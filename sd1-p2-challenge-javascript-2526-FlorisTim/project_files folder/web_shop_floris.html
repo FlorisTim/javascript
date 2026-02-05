@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pizza Shop</title>
+    <link rel="stylesheet" href="main_floris.css">
+    <script src="web_shop_logic_floris.js"></script>
+</head>
+<body>
+<div class="upperbar">
+
+    <button>Home</button>
+    <button>Connections</button>
+    <button class="special" id="cart" onclick="toggleList()">Cart</button>
+
+</div>
+<div class="hidden" id = "shoppingcart">
+    <h1>Shopping Cart</h1><button class="xbutton" onclick="toggleList()">X</button>
+    <div class="items", id="items">
+
+    </div>
+    <h1 id="totalamt">€${total}</h1>
+</div>
+<div class="main", id = "main">
+
+</div>
+</body>
+</html>

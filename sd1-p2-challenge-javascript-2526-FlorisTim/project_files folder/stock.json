@@ -1,0 +1,27 @@
+[
+  {
+    "item":"Pizza margerita",
+    "stock":5,
+    "price":5,
+    "imgref":"Images/pizzas/PizzaMargerita.jpg"
+  },
+  {
+    "item":"Pizza salami",
+    "stock":4,
+    "price":6.5,
+    "imgref":"Images/pizzas/PizzaSalami.png"
+  },
+  {
+    "item":"Pizza hawaii",
+    "stock":8,
+    "price":7,
+    "imgref":"Images/pizzas/PizzaHawaii.jpg"
+
+  },
+  {
+    "item":"voeg meer toe",
+    "stock":900,
+    "price":868,
+    "imgref":"Images/Placeholder.png"
+
+  }]

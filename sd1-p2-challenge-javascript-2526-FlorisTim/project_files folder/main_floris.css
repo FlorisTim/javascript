@@ -1,0 +1,146 @@
+body{
+    background-image: url("images/bg3.jpg");
+    background-size: initial;
+}
+
+.upperbar{
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    justify-content: center;
+    height: 90px;
+    background: firebrick;
+    gap: 25px;
+    width: 920px;
+    position: sticky;
+    top: 0px;
+    border-color: darkred;
+    border-style: solid;
+    border-width: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+button{
+    margin-top: 20px;
+    border: none;
+    height: 50px;
+    width: 175px;
+    font-size: 20px;
+    font-family: "Segoe UI";
+    color: white;
+    background-color: darkred;
+    transition: 100ms;
+}
+
+.xbutton{
+    width: 40px; !important;
+    height: 40px; !important;
+    position: absolute;
+    margin-top: 8px;
+    margin-left: 260px;
+}
+
+.hidden{
+    display: none;
+    width: 0;
+    height: 0;
+    transition: 100ms;
+}
+
+.itembutton{
+    width: 300px;
+    height: 50px;
+}
+
+button:hover{
+    background-color: white;
+    transition: 100ms;
+    color: darkred;
+}
+
+button:disabled{
+    background-color: #440000;
+    color: darkred;
+}
+
+.shoppingcart {
+    position: fixed;
+    top: 20px;
+    margin: 10px;
+    margin-left: 76%;
+    border: 10px solid darkred;
+    width: 300px;
+    background-color: #b12222;
+    box-shadow: 0 4px 8px rgba(0,0,0,.2), 0 6px 20px rgba(0,0,0,.19);
+    display: flex;
+    flex-direction: column;
+    font-family: "Segoe UI";
+    color: white;
+    font-size: 10px;
+    padding: 10px;
+    transition: 100ms;
+}
+
+.items{
+    background-color: #8B0000FF;
+    font-size: 7px;
+    width: 280px;
+    padding: 10px;
+}
+
+.main{
+    display: flex;
+    flex-direction: column;
+}
+
+.row{
+    background-color: rgba(32, 0, 0, 0);
+    display: flex;
+    margin-top: 10px;
+    justify-content: center;
+    flex-direction: row;
+    height: 370px;
+    gap: 10px;
+    padding: 20px;
+    width: 930px;
+    border-radius: 20px;
+    margin: 10px auto;
+
+}
+
+.product{
+    background-color: firebrick;
+    width: 300px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    gap: 0px;
+    border-color: darkred;
+    border-style: solid;
+    border-width: 10px;
+}
+
+
+.productimg{
+    width: 170px;
+    height: 170px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.producttitle{
+    font-family: "Segoe UI";
+    color: white;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.productnumbers{
+    font-family: "Segoe UI";
+    color: white;
+    font-weight: normal;
+    margin: 0;
+}
